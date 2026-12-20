@@ -1,30 +1,26 @@
-[![Two scholars from different artistic traditions sharing a laptop](./banner.jpg)](https://jackson-jjc.github.io/curriculum-vitae/)
+![Two scholars sharing a laptop between a Chinese mountain landscape and a brass armillary sphere](./collage.jpg)
 
 <p align="center">
-  <a href="https://jackson-jjc.github.io/curriculum-vitae/"><strong>Website</strong></a> &nbsp; · &nbsp;
-  <a href="https://jackson-jjc.github.io/curriculum-vitae/research/">Research</a> &nbsp; · &nbsp;
-  <a href="https://jackson-jjc.github.io/curriculum-vitae/publications/">Publications</a> &nbsp; · &nbsp;
-  <a href="https://jackson-jjc.github.io/curriculum-vitae/cv/">CV</a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/jiajun-chen-25b544359/">LinkedIn</a> &nbsp; · &nbsp;
   <a href="mailto:jc15u24@soton.ac.uk">Email</a>
 </p>
 
-I’m **Jiajun Chen**, a PhD researcher in Computer Science at the **University of Southampton**. I came to human–computer interaction through information technology and visual communication design.
+I’m **Jiajun Chen**, a PhD researcher in Computer Science at the **University of Southampton**. My background in visual communication design and information technology led me to human–computer interaction.
 
-My research explores how technology helps people communicate across cultures. I’m interested in when AI helps someone express an idea in another language and what gets lost along the way.
+My research explores how technology can help people communicate across cultures. Two visitors can look at the same painting and tell very different stories about it. How could a digital tool help each see what the other noticed?
 
-Through interviews and design workshops, I learn how people handle these exchanges today. I work with them to test new tools and study what it takes to deploy and maintain AI systems in everyday use.
+I use **speculative design** to imagine how those exchanges might unfold. **Research through Design (RtD)** lets me put those ideas to the test by building prototypes and watching how people adapt them. That helps me decide where AI would be useful and how to deploy it.
 
 ## Open-source collaborations
 
-I’m a co-designer of research tools developed with colleagues at the University of Birmingham and a co-author of our [ICML paper on time-series decomposition](https://proceedings.mlr.press/v306/wu26bh.html).
+My work with colleagues at the University of Birmingham includes co-designing research tools and co-authoring an [ICML paper on time-series decomposition](https://proceedings.mlr.press/v306/wu26bh.html).
 
 | Project | My contribution |
 | :--- | :--- |
-| [**DeTime**](https://github.com/systems-mechanobiology/DeTime) | I reproduced experiments and wrote code examples and visual tutorials on separating trends from cycles in a signal. |
-| [**EchoTime**](https://github.com/ZipengWu365/EchoTime) | As co-designer and co-maintainer, I developed examples showing how shape, trend and rhythm affect the similarity of two time series. |
-| [**Awesome Wearable AI**](https://github.com/ZipengWu365/awesome-wearable-ai) | I helped design the atlas so readers can see which sensors and models each study used and what the evidence supports. |
-| [**TOMC Memory**](https://github.com/ZipengWu365/TOMC) | I designed visual guides and tested whether AI assistants could recover earlier decisions and pick up unfinished tasks. |
+| [**DeTime**](https://github.com/systems-mechanobiology/DeTime) | Reproduced experiments and wrote code examples and visual tutorials on separating trends from cycles in a signal. |
+| [**EchoTime**](https://github.com/ZipengWu365/EchoTime) | Co-designer and co-maintainer. Wrote examples showing how shape, trend and rhythm affect comparisons between signals. |
+| [**Awesome Wearable AI**](https://github.com/ZipengWu365/awesome-wearable-ai) | Co-designed the atlas so readers can compare the sensors, models and evidence across studies. |
+| [**TOMC Memory**](https://github.com/ZipengWu365/TOMC) | Designed visual guides and tested whether assistants could recall past decisions and resume unfinished tasks. |
 
 ## Selected publications
 
@@ -39,7 +35,3 @@ Zipeng Wu, Jiani Wei, Shiqiao Zhou, **Jiajun Chen**, Fabian Spill, J. W. Andrews
 **The Visual Computer · 2026**  
 [SC-TAS: Stability-Constrained Task-Adaptive Saliency for Artifact-Aware Attention Transfer in JPEG-Compressed Images](https://doi.org/10.1007/s00371-026-04693-7)  
 **Jiajun Chen**, Ya Zhang, Hongxin Li · [Code](https://github.com/Jackson-jjc/SC-TAS)
-
----
-
-I mentor students through the **UK Electronics Skills Foundation** and received a **Eurographics Widening Participation Scholarship** to attend GCH 2026. [Full academic CV](https://jackson-jjc.github.io/curriculum-vitae/cv/)
