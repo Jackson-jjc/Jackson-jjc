@@ -1,4 +1,4 @@
-![Two scholars sharing a laptop between a Chinese mountain landscape and a brass armillary sphere](./collage.jpg)
+![Two scholars sharing a laptop in a Chinese study overlooking a courtyard garden](./collage.jpg)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jiajun-chen-25b544359/">LinkedIn</a> &nbsp; · &nbsp;
