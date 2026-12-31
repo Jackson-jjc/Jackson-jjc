@@ -10,7 +10,7 @@ I’m **Jiajun Chen**, a PhD researcher in Computer Science at the **University 
 
 My research explores how technology can help people communicate across cultures. Two visitors can look at the same painting and tell very different stories about it. How could a digital tool help each see what the other noticed?
 
-I use **speculative design** to imagine how those exchanges might unfold. **Research through Design (RtD)** lets me put those ideas to the test by building prototypes and watching how people adapt them. That helps me decide where AI would be useful and how to deploy it. My work has appeared at venues including *ICML*, *ACM JOCCH*, and *The Visual Computer*.
+I use **speculative design** to imagine how those exchanges might unfold. **Research through Design (RtD)** lets me put those ideas to the test by building prototypes and watching how people adapt them. That helps me decide where AI would be useful and how to deploy it. My work has appeared in *ICML*, *ACM JOCCH*, *The Visual Computer*, and *JIST*.
 
 ## Projects
 
