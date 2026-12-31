@@ -1,6 +1,7 @@
 ![Two scholars sharing a laptop in a Chinese study overlooking a courtyard garden](./study.jpg)
 
 <p align="center">
+  <a href="https://jacksonjjc.me/">Website</a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/jiajun-chen-25b544359/">LinkedIn</a> &nbsp; · &nbsp;
   <a href="mailto:jc15u24@soton.ac.uk">Email</a>
 </p>
