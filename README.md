@@ -18,21 +18,8 @@ My work with colleagues at the University of Birmingham includes co-designing re
 
 | Project | My contribution |
 | :--- | :--- |
-| [**DeTime**](https://github.com/systems-mechanobiology/DeTime) | Reproduced experiments and wrote code examples and visual tutorials on separating trends from cycles in a signal. |
-| [**EchoTime**](https://github.com/ZipengWu365/EchoTime) | Co-designer and co-maintainer. Wrote examples showing how shape, trend and rhythm affect comparisons between signals. |
-| [**Awesome Wearable AI**](https://github.com/ZipengWu365/awesome-wearable-ai) | Co-designed the atlas so readers can compare the sensors, models and evidence across studies. |
-| [**TOMC Memory**](https://github.com/ZipengWu365/TOMC) | Designed visual guides and tested whether assistants could recall past decisions and resume unfinished tasks. |
-
-## Selected publications
-
-**ACM Journal on Computing and Cultural Heritage · 2026**  
-[A Provenance-First Framework for Evidence-Linked FAIR Data and Visual Analytics of Chaoshan Drawnwork Heritage](https://doi.org/10.1145/3858626)  
-**Jiajun Chen**, Ya Zhang, Hongxin Li · [Data and code](https://github.com/Jackson-jjc/FAIR-Data-Chaoshan-Drawnwork)
-
-**ICML · 2026**  
-[Time-Series Decomposition as a Standalone Task: A Mechanism-Driven Diagnostic Benchmark](https://proceedings.mlr.press/v306/wu26bh.html)  
-Zipeng Wu, Jiani Wei, Shiqiao Zhou, **Jiajun Chen**, Fabian Spill, J. W. Andrews
-
-**The Visual Computer · 2026**  
-[SC-TAS: Stability-Constrained Task-Adaptive Saliency for Artifact-Aware Attention Transfer in JPEG-Compressed Images](https://doi.org/10.1007/s00371-026-04693-7)  
-**Jiajun Chen**, Ya Zhang, Hongxin Li · [Code](https://github.com/Jackson-jjc/SC-TAS)
+| [**TimeInfra**](https://github.com/ZipengWu365/TimeInfra) | Led UI/UX design and information flow for the Real-World Applications hub across five domains so researchers can navigate by dataset type, datasets, and benchmarks. Connected sibling projects under a unified layout and typography, and verified builds and automated checks (`build.py`, offline/rules tests). |
+| [**EchoTime**](https://github.com/ZipengWu365/EchoTime) | Co-designer and co-maintainer. Redesigned the site with the TimeInfra layout and interactive 3D decomposition explorer, and wrote examples on comparing shape, trend, and rhythm. Expanded agent tooling by running industrial-grade agent workflows paired with IBM examples, adding rolling change localization, telemetry quality caveats, a runnable MCP stdio server, and unit tests. |
+| [**DeTime**](https://github.com/systems-mechanobiology/DeTime) | Reproduced experiments, wrote code examples and visual tutorials on separating trends from cycles in a signal, and contributed a TimeInfra-aligned homepage redesign with an interactive 3D decomposition lab. |
+| [**Awesome Wearable AI**](https://github.com/ZipengWu365/awesome-wearable-ai) | Co-designed the atlas so readers can compare the sensors, models, and evidence across studies. |
+| [**TOMC Memory**](https://github.com/ZipengWu365/TOMC) | Designed visual guides, added real-world evaluation cases with reported token and timing measurements, and tested whether assistants could recall past decisions and resume unfinished tasks. |
