@@ -18,7 +18,7 @@ My work with colleagues at the University of Birmingham includes co-designing re
 
 | Project | My contribution |
 | :--- | :--- |
-| [**TimeInfra**](https://github.com/ZipengWu365/TimeInfra) | Led UI/UX design and information flow for the Real-World Applications hub across five domains so researchers can navigate by dataset type, datasets, and benchmarks. Connected sibling projects under a unified layout and typography, and verified builds and automated checks (`build.py`, offline/rules tests). |
+| [**TimeInfra**](https://github.com/ZipengWu365/TimeInfra) | Focused on user experience and making the site easy to navigate. Redesigned the UI and browsing flow across five application domains so researchers can quickly find the right datasets, benchmarks, and tools; connected related projects into a consistent experience and helped strengthen tests. |
 | [**EchoTime**](https://github.com/ZipengWu365/EchoTime) | Co-designer and co-maintainer. Redesigned the site with the TimeInfra layout and interactive 3D decomposition explorer, and wrote examples on comparing shape, trend, and rhythm. Expanded agent tooling by running industrial-grade agent workflows paired with IBM examples, adding rolling change localization, telemetry quality caveats, a runnable MCP stdio server, and unit tests. |
 | [**DeTime**](https://github.com/systems-mechanobiology/DeTime) | Reproduced experiments, wrote code examples and visual tutorials on separating trends from cycles in a signal, and contributed a TimeInfra-aligned homepage redesign with an interactive 3D decomposition lab. |
 | [**Awesome Wearable AI**](https://github.com/ZipengWu365/awesome-wearable-ai) | Co-designed the atlas so readers can compare the sensors, models, and evidence across studies. |
